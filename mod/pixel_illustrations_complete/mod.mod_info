@@ -1,0 +1,14 @@
+{
+  "author": "Oppi/Meoewi, Leef (original art); LashBWL (missing champions)",
+  "dependencies": [
+    {
+      "mod_id": "base",
+      "version": ">=0.4.11"
+    }
+  ],
+  "description": "Pixel Base Game Illustration Pack by Oppi/Meoewi (Workshop 3833392540, including Leef's and Oppi's OCs) plus the base game champions it was missing. Needs a mod that shows BanPickIllust art, such as Ban/Pick View Plus.",
+  "last_updated": "2026-12-26",
+  "mod_id": "pixel_illustrations_complete",
+  "name": "Pixel Illustration Pack - Complete",
+  "version": "0.1.0"
+}

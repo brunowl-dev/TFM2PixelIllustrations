@@ -1,0 +1,18 @@
+# Lista branca: o pacote original e os sprites do jogo sao de terceiros e nao podem ser publicados.
+/*
+!/.gitignore
+!/README.md
+!/CLAUDE.md
+!/PROMPT.md
+!/importar.bat
+!/importar.ps1
+!/mod/
+/mod/pixel_illustrations_complete/BanPickIllust/*
+!/mod/pixel_illustrations_complete/BanPickIllust/clockmaker.png
+!/mod/pixel_illustrations_complete/BanPickIllust/goblin.png
+!/mod/pixel_illustrations_complete/BanPickIllust/gorgon.png
+!/mod/pixel_illustrations_complete/BanPickIllust/mimic.png
+!/mod/pixel_illustrations_complete/BanPickIllust/octopus_general.png
+!/mod/pixel_illustrations_complete/BanPickIllust/scarecrow.png
+!/mod/pixel_illustrations_complete/BanPickIllust/skeleton.png
+!/mod/pixel_illustrations_complete/BanPickIllust/witch.png
